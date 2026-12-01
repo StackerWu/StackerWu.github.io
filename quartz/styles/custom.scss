@@ -1,3 +1,13 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// sidebar recent notes: show note titles only (no dates/tags)
+.recent-notes .recent-ul .section > .meta {
+  display: none;
+}
+
+// homepage base list: hide the English "Showing N of M entries" line
+.bases-view-meta {
+  display: none;
+}

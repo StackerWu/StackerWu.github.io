@@ -98,7 +98,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: Catppuccin
+      theme: Minimal
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: false
@@ -226,7 +226,9 @@ plugins:
       title: Recent Notes
       limit: 5
       linkToMore: false
-      showTags: true
+      showTags: false
+      hideTagPages: true
+      hideFolderPages: true
     layout:
       position: left
       priority: 25
